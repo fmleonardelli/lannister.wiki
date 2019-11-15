@@ -11,4 +11,4 @@ Lannister se encuentra alojado en un servidor gratuito https://lannister-notific
 
 Ver path en apartado de servicios.
 
-Tener en cuenta, que Lannister está conectado a una base de datos mongo y a un servicio de mensajeria Kafka; y todas están en clouds diferentes. 
+Para las pruebas tener en cuenta, que Lannister está conectado a una base de datos mongo y a un servicio de mensajeria Kafka; y todas están en clouds diferentes. 
