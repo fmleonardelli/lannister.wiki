@@ -19,6 +19,8 @@ Filtros(Query Params):
                                                       event_type: Option[String]
                                                       event_id: Option[String]
                                                       user_id: Option[String]
+                                                      date_from: Option[String] -> "yyyy-MM-dd"
+                                                      date_to: Option[String]   -> "yyyy-MM-dd"
                                                       limit: Option[Int]
                                                       offset_ Option[Int]
 
